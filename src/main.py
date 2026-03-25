@@ -4,3 +4,4 @@ print('Funcionalidad: Dashboard')
 print('Funcionalidad: Reportes')
 print('Funcionalidad: Alertas')
 print('Funcionalidad: Configuración')
+
